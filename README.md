@@ -28,7 +28,7 @@ This platform is a Proof of Concept (PoC) designed to deliver multiple digital s
 - **Databases:** Amazon DynamoDB (NoSQL)
 - **Infrastructure Provisioning:** Serverless Framwork V4 for provisioning infrastructure
 - **AWS Serverless Services:** Amazon S3, Amazon Cognito, AWS AppSync, AWS Lambda, Dynamodb Streams, Amazon SES,
-- **Frontend Hostong:** AWS Amplify Hosting for React application
+- **Frontend Hosting:** AWS Amplify Hosting for React application
 - **AI Models & Inference**: Amazon Bedrock (Claude Models including Haiku, Sonnet)
 - **Autmated Build & Deployed (CI/CD)** Github Actions
 
