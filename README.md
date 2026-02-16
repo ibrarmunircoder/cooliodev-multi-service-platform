@@ -83,9 +83,10 @@ This platform is a Proof of Concept (PoC) designed to deliver multiple digital s
 
 ### 📈 Achivements:
 
+- Reduced proposal creation time against service request from minutes to seconds using AI  
 - Improved password security posture by 80% through security insights
 - Reduced use of compromised passwords by 90% with breach detection scanning
-- Built invoices dashboard to improve user experience by 40%
+- Built an invoices dashboard to improve user experience by 40%
 - Automated CI/CD pipeline eliminating **85%** of manual deployment work
 - Designed and deployed a scalable serverless architecture on AWS
 
